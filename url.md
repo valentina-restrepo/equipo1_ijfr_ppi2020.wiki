@@ -1,1 +1,0 @@
-!![metodologia OOUX](https://user-images.githubusercontent.com/66273414/90797854-cc7f6080-e2d6-11ea-9b83-df386464b94a.PNG))
