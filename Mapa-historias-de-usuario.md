@@ -1,1 +1,2 @@
-!(![historias de husuarios](https://user-images.githubusercontent.com/66273414/90796465-f9cb0f00-e2d4-11ea-8c74-a4d1582adac5.PNG))
+![](https://user-images.githubusercontent.com/66273414/97180464-187fd300-1768-11eb-92b3-39a6ddea1ce9.PNG)
+![](https://user-images.githubusercontent.com/66273414/97180482-1d448700-1768-11eb-8e68-085f8e782f0a.PNG)
