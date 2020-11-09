@@ -1,1 +1,1 @@
-![Diagrama entidad de relación](https://user-images.githubusercontent.com/66382437/94366781-11e63900-00a0-11eb-8c1f-6c2fbef45887.PNG)
+![Modelo entidad relacion](https://user-images.githubusercontent.com/66273414/98491579-54ed0d80-2203-11eb-94ed-81a2e5c31cdc.PNG)
